@@ -1,0 +1,471 @@
+{
+  "schema_version": 1,
+  "patterns": [
+    {
+      "id": "crop-for-subject",
+      "intents": [
+        "cover",
+        "case-study"
+      ],
+      "when": "The image is evidence or sets a specific place.",
+      "decision": "Name the must-keep subject and set the crop before placing text. Try a clean adjacent plane and a full bleed from the same asset.",
+      "exception": "If either treatment clips the subject, find a better source or change composition.",
+      "evidence": [
+        "P01",
+        "P06",
+        "P07",
+        "P22"
+      ]
+    },
+    {
+      "id": "mood-to-detail",
+      "intents": [
+        "narrative",
+        "case-study"
+      ],
+      "when": "An opening establishes a world and later slides need proof.",
+      "decision": "Move from wide context to a significant close shot, not to another interchangeable wide shot.",
+      "exception": "Skip the opening hero for a deck whose first page must answer a decision.",
+      "evidence": [
+        "P03",
+        "P07",
+        "P23"
+      ]
+    },
+    {
+      "id": "one-metric",
+      "intents": [
+        "evidence"
+      ],
+      "when": "Exactly one verified value carries the claim.",
+      "decision": "Make value and unit a visual pair. Put what, where and when next to the value rather than in tiny notes.",
+      "exception": "For two equally important results use equal visual weight; do not add a trend arrow without data.",
+      "evidence": [
+        "P16",
+        "P27",
+        "P28"
+      ]
+    },
+    {
+      "id": "common-scale",
+      "intents": [
+        "comparison",
+        "evidence"
+      ],
+      "when": "The audience must compare quantitative magnitude.",
+      "decision": "Use shared units, origins and ordering. Keep direct labels and source near the data.",
+      "exception": "For unrelated KPI units use individually labelled values, not comparable lengths.",
+      "evidence": [
+        "P03",
+        "P05",
+        "P29",
+        "P30"
+      ]
+    },
+    {
+      "id": "quiet-evidence",
+      "intents": [
+        "evidence"
+      ],
+      "when": "An illustration would only repeat the topic.",
+      "decision": "Remove it; spend contrast on the claim and reserve space for context, period and source.",
+      "exception": "An annotated documentary image is appropriate when it is the evidence.",
+      "evidence": [
+        "P16",
+        "P20",
+        "P29"
+      ]
+    },
+    {
+      "id": "split-attention",
+      "intents": [
+        "explanation"
+      ],
+      "when": "An image explains something and copy needs a separate reading surface.",
+      "decision": "Anchor image and text by a shared edge; protect the crop and design the pause between them.",
+      "exception": "Text can overlap calm image space when the crop and contrast survive projection.",
+      "evidence": [
+        "P01",
+        "P07",
+        "P24"
+      ]
+    },
+    {
+      "id": "rhythm-contrast",
+      "intents": [
+        "narrative",
+        "chapter"
+      ],
+      "when": "Several consecutive pages require similar reading effort.",
+      "decision": "Alternate density by role, not by a fixed every-other rule; use one quiet transition before a demanding proof section.",
+      "exception": "A short decision memo may need no chapter slides at all.",
+      "evidence": [
+        "P02",
+        "P05",
+        "P08",
+        "P21",
+        "P27"
+      ]
+    },
+    {
+      "id": "illustration-role",
+      "intents": [
+        "instruction",
+        "narrative"
+      ],
+      "when": "Visuals have multiple jobs: setting, mechanism, instruction or evidence.",
+      "decision": "Show action in a scene, sequence in a step diagram, categories through consistent marks, numbers through typography or data.",
+      "exception": "Skip metaphor when it obscures real relationships or asks the audience to decode the picture.",
+      "evidence": [
+        "P11",
+        "P14",
+        "P16",
+        "P17",
+        "P18",
+        "P20"
+      ]
+    },
+    {
+      "id": "same-world-new-scene",
+      "intents": [
+        "narrative",
+        "instruction"
+      ],
+      "when": "Several illustrations are needed in one deck.",
+      "decision": "Lock medium, detail level, palette and treatment; vary action, setting and scale meaningfully.",
+      "exception": "Reuse the exact image only for an intentional recap or running index, never to fake multiple examples.",
+      "evidence": [
+        "P06",
+        "P17",
+        "P20",
+        "P23"
+      ]
+    },
+    {
+      "id": "compare-like-with-like",
+      "intents": [
+        "comparison",
+        "portfolio"
+      ],
+      "when": "Images are peers and the audience is comparing differences.",
+      "decision": "Align their horizon or focal subjects, scale and captions; let contrast come from the contents.",
+      "exception": "In a narrative portfolio, vary scale when a single example is supposed to dominate.",
+      "evidence": [
+        "P04",
+        "P08",
+        "P26",
+        "P29"
+      ]
+    },
+    {
+      "id": "typography-with-purpose",
+      "intents": [
+        "cover",
+        "reading"
+      ],
+      "when": "The deck needs an expressive voice and long or multilingual body copy.",
+      "decision": "Set display and reading roles independently. Check full glyph coverage and contrast in the exported font faces.",
+      "exception": "One family with weight/width contrast is better than a pairing with inconsistent scripts or voice.",
+      "evidence": [
+        "P04",
+        "P08",
+        "P12",
+        "P21",
+        "P27"
+      ]
+    },
+    {
+      "id": "annotate-the-object",
+      "intents": [
+        "instruction",
+        "explanation"
+      ],
+      "when": "Labels are meaningful only relative to parts of a thing.",
+      "decision": "Choose an angle where details are visible; draw lines to the actual points and keep labels in untextured space.",
+      "exception": "For generic attributes omit leader lines and use a simple list.",
+      "evidence": [
+        "P11",
+        "P15",
+        "P18",
+        "P19"
+      ]
+    },
+    {
+      "id": "list-is-not-chart",
+      "intents": [
+        "instruction",
+        "evidence"
+      ],
+      "when": "Bars, blocks or circles appear without a measurable size relationship.",
+      "decision": "Use equal modules or rows for topics. Encode magnitude only when the values and a scale support it.",
+      "exception": "If relative amounts are essential, convert the list to a measured chart.",
+      "evidence": [
+        "P25",
+        "P28",
+        "P30"
+      ]
+    },
+    {
+      "id": "regional-specificity",
+      "intents": [
+        "narrative",
+        "case-study"
+      ],
+      "when": "A place, culture or time period is central.",
+      "decision": "Source a verifiable artifact or photo; distinguish it from motif and atmospherics. Caption provenance.",
+      "exception": "Do not use one region's motif as a substitute for another's or claim generated art is documentary.",
+      "evidence": [
+        "P04",
+        "P18",
+        "P19",
+        "P22"
+      ]
+    },
+    {
+      "id": "support-the-speaker",
+      "intents": [
+        "education",
+        "reading"
+      ],
+      "when": "The presentation is for a live talk, especially an A2 audience.",
+      "decision": "Give each slide a short headline and very little copy; put extra detail in speaker notes. Group headings tightly with related text.",
+      "exception": "For a standalone PDF include the necessary argument and citations on the page, not solely notes.",
+      "evidence": [
+        "P05",
+        "P09",
+        "P14",
+        "P20"
+      ]
+    },
+    {
+      "id": "metaphor-as-interface",
+      "intents": [
+        "navigation",
+        "chapter"
+      ],
+      "when": "The deck itself is a journey with named stops or levels.",
+      "decision": "If a metaphor identifies sections, keep it at transitions and add plain labels for static PDFs.",
+      "exception": "If the metaphor costs room or needs a clickable element in a static PDF, discard it.",
+      "evidence": [
+        "P09",
+        "P25"
+      ]
+    },
+    {
+      "id": "identity-not-stickers",
+      "intents": [
+        "cover",
+        "narrative"
+      ],
+      "when": "A deck needs personality without visual noise.",
+      "decision": "Use a repeated accent, type voice or crop grammar; reserve stronger treatments for transitions and hero pages.",
+      "exception": "Decoration can be the focus for a mood presentation, not for a data table.",
+      "evidence": [
+        "P01",
+        "P02",
+        "P13",
+        "P18",
+        "P23"
+      ]
+    },
+    {
+      "id": "layer-with-purpose",
+      "intents": [
+        "cover",
+        "portfolio"
+      ],
+      "when": "The title and image are read as one gesture.",
+      "decision": "Overlap them only after the name reads at thumbnail size and key features of the subject remain clear.",
+      "exception": "Separate the layers for long labels, dense content or accessibility constraints.",
+      "evidence": [
+        "P08",
+        "P10",
+        "P29"
+      ]
+    },
+    {
+      "id": "process-not-cards",
+      "intents": [
+        "instruction",
+        "evidence"
+      ],
+      "when": "A sequence describes real change over time.",
+      "decision": "Use one common timeline, direction or stages. Reflect dates/gaps when distance has meaning.",
+      "exception": "Use a cycle only if the process really repeats; explain branches and uncertainty.",
+      "evidence": [
+        "P03",
+        "P14",
+        "P23",
+        "P28"
+      ]
+    },
+    {
+      "id": "proof-by-format",
+      "intents": [
+        "evidence",
+        "proposal"
+      ],
+      "when": "Budget, timing and audience need different evidence.",
+      "decision": "Use a table for exact lookup, a timeline for sequence and a chart for magnitude; don't homogenize them as three card grids.",
+      "exception": "If a user must act now, lead with the implication; put detail in appendix as needed.",
+      "evidence": [
+        "P09",
+        "P24",
+        "P27",
+        "P28"
+      ]
+    }
+  ],
+  "evidence": {
+    "P01": {
+      "title": "Aloha Design: соцсети и материалы",
+      "url": "https://i.pinimg.com/736x/5b/d1/73/5bd173961a7f4fc9a66a6eaacfde1529.jpg",
+      "scope": "multi-slide preview only"
+    },
+    "P02": {
+      "title": "Adobe Firefly × BBDO UAE",
+      "url": "https://i.pinimg.com/736x/80/cd/7d/80cd7de241091af303445508d0377937.jpg",
+      "scope": "multi-slide preview only"
+    },
+    "P03": {
+      "title": "Nordhabitat: архитектура",
+      "url": "https://i.pinimg.com/736x/13/cd/53/13cd5361fc82a5e811e829b1be44106d.jpg",
+      "scope": "multi-slide preview only"
+    },
+    "P04": {
+      "title": "Историко-культурная дека: портреты в арках",
+      "url": "https://i.pinimg.com/736x/44/b7/08/44b7080a1edb50f5dd75049a232b42fc.jpg",
+      "scope": "multi-slide preview only"
+    },
+    "P05": {
+      "title": "Like a Magazine!: Marketing Ethics",
+      "url": "https://i.pinimg.com/736x/31/c1/78/31c178838c4e412bb15b724efbd5f2f6.jpg",
+      "scope": "multi-slide preview only"
+    },
+    "P06": {
+      "title": "NOVA Creative Pitch Deck",
+      "url": "https://i.pinimg.com/736x/62/72/b5/6272b5e92be9b94f440dd03c1aae7b1a.jpg",
+      "scope": "multi-slide preview only"
+    },
+    "P07": {
+      "title": "Space Betters Life: интерьеры",
+      "url": "https://i.pinimg.com/736x/11/64/8c/11648c1ae0fc9ba55e32fd66bd2d1eec.jpg",
+      "scope": "multi-slide preview only"
+    },
+    "P08": {
+      "title": "MINIM: редакционное портфолио",
+      "url": "https://i.pinimg.com/736x/79/27/55/792755ee3d7e1725b8f8e73096efa7cf.jpg",
+      "scope": "multi-slide preview only"
+    },
+    "P09": {
+      "title": "Service training: blue accent",
+      "url": "https://i.pinimg.com/736x/c1/ce/3b/c1ce3bff5d88131640a7bba4677fc625.jpg",
+      "scope": "multi-slide preview only"
+    },
+    "P10": {
+      "title": "AERIS: breathing-product case study",
+      "url": "https://i.pinimg.com/736x/0d/4d/17/0d4d17b6e8b985d5cd9426a6a359c889.jpg",
+      "scope": "multi-slide preview only"
+    },
+    "P11": {
+      "title": "Kitchen Utensils Infographics",
+      "url": "https://www.pinterest.com/pin/648870258834754840/",
+      "scope": "multi-slide preview only"
+    },
+    "P12": {
+      "title": "Watercolor Cookbook",
+      "url": "https://www.pinterest.com/pin/659636676698381381/",
+      "scope": "multi-slide preview only"
+    },
+    "P13": {
+      "title": "Food Menu / Cooking",
+      "url": "https://www.pinterest.com/pin/219128338113519045/",
+      "scope": "multi-slide preview only"
+    },
+    "P14": {
+      "title": "Food and Nutrition Workshop",
+      "url": "https://www.pinterest.com/pin/214554369739055172/",
+      "scope": "multi-slide preview only"
+    },
+    "P15": {
+      "title": "Brain Infographics",
+      "url": "https://i.pinimg.com/736x/d2/f6/ae/d2f6aefd94e91302f34f85828ca203b0.jpg",
+      "scope": "multi-slide preview only"
+    },
+    "P16": {
+      "title": "Action Guide Against School Bullying",
+      "url": "https://i.pinimg.com/736x/6f/f7/6b/6ff76bf3e3659297954d3ba18c274064.jpg",
+      "scope": "multi-slide preview only"
+    },
+    "P17": {
+      "title": "Practical Life: Mental Health Tips",
+      "url": "https://i.pinimg.com/736x/99/93/a5/9993a58c71c99cff6952c27402882170.jpg",
+      "scope": "multi-slide preview only"
+    },
+    "P18": {
+      "title": "Culture and Traditions in Chiapas",
+      "url": "https://i.pinimg.com/originals/43/75/fa/4375fa2a62e242d337ac9455dd1876c3.png",
+      "scope": "multi-slide preview only"
+    },
+    "P19": {
+      "title": "Ranking of Best Destinations in Asia",
+      "url": "https://i.pinimg.com/originals/b1/00/34/b100348abea41324f11d4dbdb1c698ca.png",
+      "scope": "multi-slide preview only"
+    },
+    "P20": {
+      "title": "Socio-emotional Skills in Education",
+      "url": "https://i.pinimg.com/originals/98/0f/d9/980fd9c4ecf257e82f33d1e74d03894e.png",
+      "scope": "multi-slide preview only"
+    },
+    "P21": {
+      "title": "Pitch Deck в приглушённых оттенках",
+      "url": "https://www.pinterest.com/pin/606649012335329501/",
+      "scope": "multi-slide preview only"
+    },
+    "P22": {
+      "title": "Earth Day: экологическая история",
+      "url": "https://i.pinimg.com/736x/b2/69/85/b26985ce8d8528d9715fd85f886f548d.jpg",
+      "scope": "multi-slide preview only"
+    },
+    "P23": {
+      "title": "Spices & Seasonings",
+      "url": "https://www.pinterest.com/pin/375276581468688143/",
+      "scope": "multi-slide preview only"
+    },
+    "P24": {
+      "title": "Organic Food Pitch Deck",
+      "url": "https://www.pinterest.com/pin/741334788673723822/",
+      "scope": "multi-slide preview only"
+    },
+    "P25": {
+      "title": "The Tower Building",
+      "url": "https://www.pinterest.com/pin/4714774599727764/",
+      "scope": "multi-slide preview only"
+    },
+    "P26": {
+      "title": "KITCHEN: монохромный каталог",
+      "url": "https://www.pinterest.com/pin/293296994484114185/",
+      "scope": "multi-slide preview only"
+    },
+    "P27": {
+      "title": "Oddwell Studio: история продукта",
+      "url": "https://i.pinimg.com/736x/2e/73/11/2e7311421e73ba7f8960916163d7b8b7.jpg",
+      "scope": "multi-slide preview only"
+    },
+    "P28": {
+      "title": "Project Proposal: чёрный и кремовый",
+      "url": "https://i.pinimg.com/736x/58/4f/e2/584fe20a04aea117f28ae07f4a23f0be.jpg",
+      "scope": "multi-slide preview only"
+    },
+    "P29": {
+      "title": "PRODUCT Introduction: коллекция одежды",
+      "url": "https://i.pinimg.com/736x/fd/58/ce/fd58ceb135f56a70210306cab380a8eb.jpg",
+      "scope": "multi-slide preview only"
+    },
+    "P30": {
+      "title": "Accelerating Sustainable Business Growth",
+      "url": "https://i.pinimg.com/736x/79/8c/05/798c052a96867ea711ef7948f06c31cd.jpg",
+      "scope": "multi-slide preview only"
+    }
+  }
+}

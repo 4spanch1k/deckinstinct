@@ -1,0 +1,4 @@
+__pycache__/
+.venv/
+examples/rail-freight/.media/
+examples/rail-freight/out/

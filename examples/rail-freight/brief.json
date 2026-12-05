@@ -1,0 +1,46 @@
+{
+  "audience": "English A2 classroom",
+  "purpose": "Explain how Kazakhstan and China move goods by rail.",
+  "slides": [
+    {
+      "title": "Kazakhstan and China",
+      "body": "How the two countries move goods by train",
+      "image": "border",
+      "credit": "NASA • Kazakhstan–China border",
+      "source": "https://www.nasa.gov/image-article/snow-covered-mountains-along-kazakhstan-china-border/"
+    },
+    {
+      "title": "Two rail crossings",
+      "body": "Trains cross the border at two main points.",
+      "crossings": [
+        "Dostyk – Alashankou",
+        "Altynkol – Khorgos"
+      ],
+      "image": "rail",
+      "credit": "Yaohua2000 • Alashankou, 2006 • CC BY-SA 3.0 • Layout crop",
+      "source": "https://commons.wikimedia.org/wiki/File:Western-most_end_of_Northern_Xinjiang_Railway.jpg"
+    },
+    {
+      "title": "Goods moved by train",
+      "value": "32",
+      "unit": "million tonnes",
+      "body": "Goods moved by rail between Kazakhstan and China in 2024.",
+      "credit": "Source: Embassy of Kazakhstan in China",
+      "source": "https://www.gov.kz/org/mfa-beijing/activities/2110?lang=en"
+    }
+  ],
+  "revision_evidence": {
+    "year": 2024,
+    "total_million_tonnes": "32",
+    "directions": [
+      {
+        "label": "Kazakhstan to China",
+        "million_tonnes": "19.935"
+      },
+      {
+        "label": "China to Kazakhstan",
+        "million_tonnes": "12.112"
+      }
+    ]
+  }
+}

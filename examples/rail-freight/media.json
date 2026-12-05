@@ -1,0 +1,18 @@
+{
+  "border.jpg": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2023/03/iss064e011823.jpg?resize=1536,864",
+    "sha256": "3273e6c6f1c3acb02183e1c8ea98134f87101a4ecc7f334065ef31f528d6f035"
+  },
+  "rail.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Western-most_end_of_Northern_Xinjiang_Railway.jpg",
+    "sha256": "e0526fa3d0f89ba556f63da0a1cd358299ef04a2cc246de275372456a9ae1472"
+  },
+  "Onest.ttf": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/onest/Onest%5Bwght%5D.ttf",
+    "sha256": "966c5c29b4755da84b6854d5c21dd4eaa2420225d0e9874de602de176d4a9f31"
+  },
+  "Lora.ttf": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/lora/Lora%5Bwght%5D.ttf",
+    "sha256": "822a6621ccbe8d97d20ac88c1c41f5615c9c2c202eaa75f272cd452aac6475a7"
+  }
+}
