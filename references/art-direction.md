@@ -11,3 +11,11 @@ Design for the distance and reading time the audience has. Write a specific idea
 
 Think in conditions and exceptions. A lime circle from a reference is not a rule; isolating the focal value is. Compare a quiet typographic treatment, a small badge and a graph. Pick the treatment that helps this claim land.
 
+
+## Research and apply the reference
+
+Start with any reference the user provides, then search for presentations appropriate to the topic and examine the real subject. Identify specific recognizable elements, including brand marks, characters, actual products, photography, material textures, expressive typography, layout, scale and visual rhythm. A brand presentation should feel recognizably connected to the brand, while an individual biography should use the person’s supplied photos and facts and draw its design direction from relevant biography examples.
+
+Follow the user’s selected examples closely in composition, visual character, hierarchy and use of imagery, adapting them to the actual story and constraints. Do not reduce a rich reference to a palette or generic shapes. When choosing fonts, check language coverage and select display and reading faces that express the reference’s character. Keep slides visually varied while remaining coherent.
+
+Plan a distinct visual role for each slide. Use meaningful subject-specific imagery, recognizable products or characters where appropriate; do not use repeated generic blocks as substitutes for those subjects. Remove recurring footer slogans and ornament that do not help the audience navigate or understand.

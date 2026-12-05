@@ -15,3 +15,9 @@ Search for the subject plus action and visual style, e.g. “operator triaging p
 
 For fonts, try [Lora](https://github.com/google/fonts/tree/main/ofl/lora) display with [Onest](https://github.com/google/fonts/tree/main/ofl/onest) reading as one editorial direction, not a default. Use pinned local files and keep licenses. For A2 education, prioritize a short clear headline and copy; place fuller speech in notes when requested. Don't copy designs or images from Pinterest unless rights permit; use pins as visual references only.
 
+
+## Subject-specific visuals
+
+Research real products, logos, characters, places and other recognizable subject details before selecting or creating visuals. Use user-supplied personal photos and biography for an individual story, preserving identity and context. When image generation is available, create original slide-specific imagery guided by the researched subject and selected design references. Actually embed and inspect each generated image in the delivered file; a generated image that is not used does not satisfy the slide’s visual need. Generation is illustrative and does not replace authentic logos, personal photos or archival evidence when accuracy matters.
+
+Without image generation, search for real photos, vectors and other suitable imagery and verify the license for each asset before embedding it. Use official brand assets where their terms permit the intended use. Distinguish illustrations from historical or documentary photographs and do not present generated imagery as archival evidence. If an essential visual cannot be acquired or embedded, resolve the gap and report any remaining limitation.
