@@ -7,6 +7,14 @@ description: Create or redesign polished presentation decks and slide PDFs. Use 
 
 Make a presentation, not a filled theme. The repository is read-only at runtime: maintainers curate design patterns in Git; requests do not change them.
 
+## Completion rule
+
+Treat the user's brief, the mandatory steps below and the applicable requirements in their linked references as acceptance criteria. Track each until you have evidence it is satisfied. Apply conditional rules when their stated conditions hold. Keep optional design patterns optional. Only an explicit change from the user can waive a requirement.
+
+A deck is ready only after you have opened **every page of the final deliverable individually at presentation size**, verified its content, and recorded the specific visible feature that explains each substantive slide, including the opening and closing. A contact sheet supports sequence review only. An uninspected page or a missing explanatory visual blocks delivery. Fix what you can, export again and review the affected pages. If an essential check remains impossible, report the blocker, affected pages and remaining work, and identify the deck as a draft. In the handoff, report the actual number of individually reviewed pages out of the final page count and any agreed exceptions.
+
+## Workflow
+
 1. **Agree on the brief.** Follow [brief.md](references/brief.md). Ask one missing question at a time, then confirm the audience, outcome, and usage when they were not already agreed. Draft provisional directions while gathering answers; do not silently commit to an ambiguous topic.
 2. **Outline the argument.** Write the one sentence this deck should leave behind. For each slide, identify what the audience must notice first, then what evidence or action comes next. For each substantive slide, write the specific thing a listener will learn. Cut any line whose removal costs the audience no fact, relationship, decision or necessary orientation. Put useful speaking detail in the notes. Do not invent data or present a mock example as evidence.
 3. **Research the visual direction.** Study the user’s supplied examples first. Search for relevant presentations and real subject matter where available, then identify the actual visual elements, imagery, typography and compositions that make them distinctive. For a brand or product, research its recognizable identity and real products; for a personal story, work with the user’s photographs and biography. Follow the selected references closely, within the brief and usage rights. Read [art-direction.md](references/art-direction.md) for the practical workflow.
