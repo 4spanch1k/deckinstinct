@@ -17,7 +17,7 @@ The agent asks one missing question at a time, sets a direction, sources assets 
 ## What the agent reads
 
 - [Design graph](references/patterns.json): 20 conditional decisions, their exceptions, and links to evidence from 30 Pinterest previews. Each preview is reference only, not a licensed asset or a claim that we read the complete deck.
-- [Brief](references/brief.md), [art direction](references/art-direction.md), [asset sources](references/assets.md), and [rendered review](references/review.md).
+- [Brief](references/brief.md), [art direction](references/art-direction.md), [asset sources](references/assets.md), [typography](references/typography.md), and [rendered review](references/review.md).
 - [Rail-freight demo](examples/rail-freight/): the same three slides, facts, assets, typography and renderer, composed two ways for inspection. Variant C incorporates reviewer feedback and adds a sourced comparison, so it is not part of A/B. This is an authored demonstration, **not** evidence of independent agent performance.
 
 ## Test it

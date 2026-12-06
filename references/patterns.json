@@ -8,7 +8,7 @@
         "case-study"
       ],
       "when": "The image is evidence or sets a specific place.",
-      "decision": "Name the must-keep subject and set the crop before placing text. Try a clean adjacent plane and a full bleed from the same asset.",
+      "decision": "Name the must-keep subject and set the crop before placing text. Start with full bleed and a quiet text area; blend a partial photo into its text-side background.",
       "exception": "If either treatment clips the subject, find a better source or change composition.",
       "evidence": [
         "P01",
@@ -38,7 +38,7 @@
         "evidence"
       ],
       "when": "Exactly one verified value carries the claim.",
-      "decision": "Make value and unit a visual pair. Put what, where and when next to the value rather than in tiny notes.",
+      "decision": "Pair the value and unit with an explanatory visual, such as a scale, comparison or annotated evidence. Keep what, where and when legible.",
       "exception": "For two equally important results use equal visual weight; do not add a trend arrow without data.",
       "evidence": [
         "P16",
@@ -68,7 +68,7 @@
         "evidence"
       ],
       "when": "An illustration would only repeat the topic.",
-      "decision": "Remove it; spend contrast on the claim and reserve space for context, period and source.",
+      "decision": "Replace it with meaningful evidence, such as a comparison chart or a small annotated detail; keep contrast on the claim and make the period and source legible.",
       "exception": "An annotated documentary image is appropriate when it is the evidence.",
       "evidence": [
         "P16",
@@ -82,8 +82,8 @@
         "explanation"
       ],
       "when": "An image explains something and copy needs a separate reading surface.",
-      "decision": "Anchor image and text by a shared edge; protect the crop and design the pause between them.",
-      "exception": "Text can overlap calm image space when the crop and contrast survive projection.",
+      "decision": "Protect the crop and integrate photo and text in one composition, blending the photo edge into the reading surface.",
+      "exception": "An archival image can remain a separate plate if cropping would destroy essential evidence.",
       "evidence": [
         "P01",
         "P07",
