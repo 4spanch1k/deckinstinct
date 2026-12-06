@@ -18,7 +18,7 @@ For fonts, try [Lora](https://github.com/google/fonts/tree/main/ofl/lora) displa
 
 ## Subject-specific visuals
 
-Before searching or generating, map each slide claim to a visual, planned position and specific subject. On cover and closer, use imagery that introduces or resolves the narrative. If the evidence is a chart, map, diagram or annotated screenshot, use that as the visual; do not add a picture just to satisfy a count. More than one image is appropriate when a sequence or comparison needs it.
+Before searching or generating, map each slide claim to a visual, planned position and specific subject. On cover and closer, use imagery that introduces or resolves the narrative. When a chart, map, diagram or screenshot provides the evidence, compose a relevant illustration into the page. For example, show the actual object being compared beside the marks and preserve their common scale. More than one image is appropriate when a sequence or comparison needs it.
 
 Research real products, logos, characters, places and other recognizable subject details before selecting or creating visuals. Use user-supplied personal photos and biography for an individual story, preserving identity and context. When image generation is available, create original slide-specific imagery guided by the researched subject and selected design references. Actually embed and inspect each generated image in the delivered file; a generated image that is not used does not satisfy the slide’s visual need. Generation is illustrative and does not replace authentic logos, personal photos or archival evidence when accuracy matters.
 

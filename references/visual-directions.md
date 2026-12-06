@@ -16,7 +16,7 @@ Use supplied examples first. Pick a direction that suits the audience, subject a
 
 ## From references to rendered scenes
 
-For each narrative slide write a one-line art brief: who or what is present, what happens, which visible detail carries the claim, and where the headline can sit. For a history slide about trade, identify a documented item of exchange before depicting the transaction. For a place or data claim, a sourced map or legible comparison may carry the explanation.
+For every slide write a one-line art brief: who or what is present, what happens, which visible detail carries the claim, and where the headline can sit. For a history slide about trade, identify a documented item of exchange before depicting the transaction. For a place or data claim, compose subject-specific artwork around a sourced map or legible comparison.
 
 Generate original illustrations from those briefs where appropriate. Label historical reconstructions. Otherwise find, download and embed relevant art from a licensed collection, museum or Figma Community file after checking the individual item's terms. A Pinterest or Canva preview can guide composition. For reuse of Canva artwork check rights to the specific element and intended use, including separate distribution. [Canva content license](https://www.canva.com/policies/content-license-agreement/)
 

@@ -12,7 +12,7 @@ Try:
 
 > Use deckinstinct to make a six-slide 16:9 PDF for an A2 English classroom. Explain how Kazakhstan and China move goods by rail. Confirm the brief with me before drafting. Make it easy to present, not an essay. Keep numbers sourced and photos distinct.
 
-The agent asks one missing question at a time, sets a direction, sources assets and renders a PDF. The skill does not require any API key. It needs a PDF-capable host, and network access if the assets are not available locally. Codex with image generation can create original art; without image generation, the agent sources and embeds licensed art. It doesn't draw faux decorative illustrations as a fallback. Native evidence charts are fine.
+The agent asks one missing question at a time, sets a direction, sources assets and renders a PDF. The skill does not require any API key. It needs a PDF-capable host, and network access if the assets are not available locally. Codex with image generation can create original art; without image generation, the agent sources and embeds licensed art. It doesn't draw faux decorative illustrations as a fallback. Every page requires a subject-specific illustration and a creative composition, including pages with evidence charts or source credits.
 
 ## What the agent reads
 
